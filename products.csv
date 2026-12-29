@@ -1,0 +1,25 @@
+product_id,product_name,category,list_price
+1,Wireless Mouse,Electronics,3268.25
+2,Bluetooth Speaker,Electronics,319.05
+3,USB-C Hub,Electronics,1519.14
+4,Keyboard,Electronics,1270.41
+5,Power Bank,Electronics,3734.06
+6,Webcam,Electronics,3447.16
+7,Cotton Shirt,Fashion,4481.46
+8,Denim Jeans,Fashion,616.31
+9,Sneakers,Fashion,2224.22
+10,Handbag,Fashion,342.03
+11,Kurta,Fashion,1248.46
+12,Watch,Fashion,2624.71
+13,Bedsheet,Home,326.37
+14,Water Bottle,Home,1153.42
+15,Desk Lamp,Home,3318.45
+16,Storage Box,Home,2814.72
+17,Cookware Set,Home,1257.11
+18,Cushion,Home,3027.48
+19,Face Wash,Beauty,4084.27
+20,Moisturizer,Beauty,230.19
+21,Sunscreen,Beauty,4066.93
+22,Shampoo,Beauty,3550.07
+23,Body Lotion,Beauty,1832.2
+24,Serum,Beauty,945.3
